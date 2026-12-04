@@ -37,7 +37,8 @@
   --tinta:#1F232A;
   --suave:#585E68;
   --linha:#E3D8C8;
-  --zap:#1EA952;
+  --zap:#148342;
+  --coral-txt:#C2482D;
   --raio:22px;
   --sombra:0 18px 40px -22px rgba(31,35,42,.35);
   --mola:cubic-bezier(.34,1.56,.64,1);
@@ -59,7 +60,7 @@ p{margin:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .pular{position:absolute;left:12px;top:-60px;z-index:80;background:var(--tinta);color:#fff;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700}
 .pular:focus{top:12px}
-.selo{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--azul)}
+.selo{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--azul-esc)}
 .selo::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--coral);flex:none}
 
 /* barrinha de leitura */
@@ -130,7 +131,7 @@ p{margin:0}
 .o2{width:240px;height:240px;left:-110px;bottom:40px}
 .tratamentos .selo{color:#fff}
 .tratamentos h2{margin-top:14px;max-width:18ch}
-.tratamentos .intro{margin-top:16px;color:#E7F0FA;max-width:52ch}
+.tratamentos .intro{margin-top:16px;color:#fff;max-width:52ch}
 .lista{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.28)}
 .lista li{border-bottom:1px solid rgba(255,255,255,.28)}
 .lista details summary{position:relative;list-style:none;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:22px 2px;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -149,7 +150,7 @@ p{margin:0}
 .lista details[open]:not(.fechando) .mais::after{transform:translate(-50%,-50%) rotate(0deg)}
 .lista .corpo{overflow:hidden}
 .lista .dentro{display:flex;align-items:flex-start;gap:16px;padding:2px 2px 26px}
-.lista .dentro p{font-size:1.02rem;color:#EEF5FC;max-width:56ch}
+.lista .dentro p{font-size:1.02rem;color:#fff;max-width:56ch}
 .lista .dentro a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800;color:#fff;text-underline-offset:4px}
 .lista .dentro a svg{width:18px;height:18px}
 
@@ -173,7 +174,7 @@ p{margin:0}
 .passos h2{margin-top:14px;max-width:20ch}
 .passos ol{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:16px}
 .passos li{background:#fff;border-radius:var(--raio);padding:22px 22px 24px 92px;position:relative;border:1px solid var(--linha);min-height:104px}
-.passos .etapa{display:block;font-weight:800;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);margin-bottom:4px}
+.passos .etapa{display:block;font-weight:800;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-txt);margin-bottom:4px}
 .passos li h3{font-size:1.1rem}
 .passos li p{margin-top:6px;color:var(--suave)}
 .passos .pico{position:absolute;left:20px;top:22px;width:54px;height:54px;padding:9px;border-radius:50%;background:var(--pessego);color:var(--coral);fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
@@ -237,7 +238,7 @@ p{margin:0}
 .horas li span:last-child{font-weight:700}
 .horas li.hoje{z-index:0;border-bottom-color:transparent;padding-left:12px;padding-right:12px;margin:0 -8px}
 .horas li.hoje::before{content:"";position:absolute;inset:0;background:var(--azul-fundo);border-radius:10px;z-index:-1}
-.horas li.hoje span:first-child::after{content:" · hoje";color:var(--azul);font-weight:800}
+.horas li.hoje span:first-child::after{content:" · hoje";color:var(--azul-esc);font-weight:800}
 .cartao .acoes{margin-top:26px}
 .cartao .tel{display:inline-block;margin-top:18px;color:var(--suave);font-size:.95rem}
 .cartao .tel a{font-weight:800;color:var(--tinta)}
@@ -250,7 +251,7 @@ p{margin:0}
 .final .gigante{display:flex;font:300 clamp(5rem,30vw,17rem)/.8 Comfortaa,sans-serif;letter-spacing:-.05em;color:rgba(255,255,255,.1);position:absolute;left:50%;bottom:-.12em;transform:translateX(-50%);white-space:nowrap;pointer-events:none;user-select:none;-webkit-user-select:none}
 .final .gigante span{display:inline-block;pointer-events:auto}
 .final h2{max-width:18ch;margin:0 auto}
-.final p{margin:16px auto 0;color:#E7F0FA;max-width:40ch}
+.final p{margin:16px auto 0;color:#fff;max-width:40ch}
 .final .btn{margin-top:30px}
 .bolhinha{display:none}
 
@@ -532,7 +533,7 @@ p{margin:0}
       <span class="selo in" style="--d:.05s">Centro de Sapucaia do Sul</span>
       <h1 id="titulo" class="h1-anima"><span class="pal" style="--i:0">Há</span> <span class="pal" style="--i:1">mais</span> <span class="pal" style="--i:2">de</span> <span class="pal" style="--i:3">15</span> <span class="pal" style="--i:4">anos</span> <span class="pal" style="--i:5">buscando</span> <span class="pal" style="--i:6">a</span> <span class="pal" style="--i:7">melhor</span> <span class="pal" style="--i:8">versão</span> <span class="pal" style="--i:9">de</span> <span class="pal risco" style="--i:10">cada sorriso<svg class="traco" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M4 8 C 50 26, 150 26, 196 6"/></svg><svg class="brilho-fim" aria-hidden="true"><use href="#i-estrela"/></svg></span><span class="pal" style="--i:11">.</span></h1>
       <p class="lead in" style="--d:.8s">No Centro de Sapucaia do Sul, na R. Ulisses Cabral. Da limpeza ao implante, com agendamento direto pelo WhatsApp.</p>
-      <p class="estado in" style="--d:.95s" data-estado aria-live="polite"><i></i><span>Seg a sex, 8h às 19h · sáb, 8h às 12h</span></p>
+      <p class="estado in" style="--d:.95s" data-estado><i></i><span>Seg a sex, 8h às 19h · sáb, 8h às 12h</span></p>
       <div class="acoes in" style="--d:1.05s">
         <a class="btn btn-zap" data-zap href="https://wa.me/5551999705510" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar avaliação</a>
         <a class="btn btn-linha" href="#visite"><svg aria-hidden="true"><use href="#i-pino"/></svg>Como chegar</a>
@@ -631,12 +632,12 @@ p{margin:0}
         <span class="selo">Avaliações</span>
         <h2 id="aval-tit">O que os pacientes escrevem no Google</h2>
       </div>
-      <div class="setas" aria-label="Passar avaliações">
+      <div class="setas" role="group" aria-label="Passar avaliações">
         <button type="button" data-dir="-1" aria-label="Avaliação anterior"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
         <button type="button" data-dir="1" aria-label="Próxima avaliação"><svg aria-hidden="true"><use href="#i-seta"/></svg></button>
       </div>
     </div>
-    <div class="carrossel" id="carrossel" data-v tabindex="0" aria-label="Avaliações de pacientes">
+    <div class="carrossel" id="carrossel" data-v tabindex="0" role="region" aria-label="Avaliações de pacientes">
       <figure style="--c:0"><span class="estrelas" role="img" aria-label="5 estrelas"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><blockquote>Excelentes profissionais, preço justo. Gratidão ao Dr. Felipe, atendimento maravilhoso! Obrigada por toda paciência e carinho no atendimento da minha mãe!</blockquote><figcaption>Simone G., no Google</figcaption></figure>
       <figure style="--c:1"><span class="estrelas" role="img" aria-label="5 estrelas"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><blockquote>Facilidade no agendamento. Recepção excelente, tudo sempre bem explicado. Profissionais atendem no horário marcado. Limpeza do ambiente impecável.</blockquote><figcaption>Sonia, no Google</figcaption></figure>
       <figure style="--c:2"><span class="estrelas" role="img" aria-label="5 estrelas"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span><blockquote>Experiência maravilhosa! Atendente Daniele e Dr. Felipe muito atenciosos. Sempre que preciso saio da minha cidade para ser atendida por eles.</blockquote><figcaption>Andrielly, no Google</figcaption></figure>
@@ -740,6 +741,7 @@ p{margin:0}
 <script>
 (function(){
   var doc=document,raiz=doc.documentElement;
+  try{
   var reduz=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
   var cada=function(sel,fn){[].forEach.call(doc.querySelectorAll(sel),fn)};
   var NUM='5551999705510';
@@ -882,6 +884,7 @@ p{margin:0}
     var io2=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('fora',!e.isIntersecting)})},{rootMargin:'80px 0px'});
     cada('main > section',function(s){io2.observe(s)});
   }
+  }catch(e){raiz.classList.remove('js')}
 })();
 </script>
 </body>
